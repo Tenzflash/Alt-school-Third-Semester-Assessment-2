@@ -1,0 +1,14 @@
+.git
+.gitignore
+README.md
+LICENSE
+docker-compose.yml
+Dockerfile
+.dockerignore
+kubernetes/
+scripts/
+evidence/
+vendor/
+*.exe
+*.tar.gz
+.DS_Store

@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: muchtodo
+data:
+  MONGO_HOST: "mongodb-svc"
+  MONGO_PORT: "27017"
+  MONGO_DB: "muchtodo"
+  APP_PORT: "8080"
